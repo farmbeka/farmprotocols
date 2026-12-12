@@ -383,99 +383,6 @@
     color:var(--cream-dim);
     letter-spacing:0.04em;
   }
-
-  /* ---------- FIELD LOG (standalone card, matches zone-card style) ---------- */
-  .fp-card {
-    background: var(--bg-soft-2);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 28px 30px;
-    margin-bottom: 8px;
-  }
-
-  .fp-preview-link {
-    font-family:'IBM Plex Mono',monospace;
-    font-size:11.5px;
-    color: var(--green);
-    letter-spacing:0.04em;
-    text-decoration:none;
-    white-space: nowrap;
-  }
-  .fp-preview-link:hover{ color: var(--cream); }
-
-  .fp-preview-entry {
-    display: flex;
-    gap: 16px;
-  }
-
-  .fp-connector {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding-top: 5px;
-    flex-shrink: 0;
-  }
-
-  .fp-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
-  .fp-dot-zone1 { background: var(--cream-dim); }
-  .fp-dot-zone2 { background: var(--blue); }
-  .fp-dot-zone3 { background: var(--green); }
-  .fp-dot-multi { background: var(--cream-dim); }
-
-  .fp-thread-line { width: 1px; background: var(--line-strong); flex: 1; margin-top: 4px; min-height: 24px; }
-
-  .fp-preview-datecol { min-width: 66px; flex-shrink: 0; padding-top: 0; }
-  .fp-preview-date {
-    font-family:'IBM Plex Mono',monospace;
-    font-size: 10.5px;
-    color: var(--gold);
-    letter-spacing: 0.04em;
-    line-height: 1.5;
-  }
-
-  .fp-preview-body { flex: 1; min-width: 0; padding-bottom: 20px; }
-
-  .fp-preview-tags {
-    display: flex;
-    gap: 6px;
-    margin-bottom: 8px;
-    flex-wrap: wrap;
-  }
-
-  .fp-preview-tags span{
-    font-family:'IBM Plex Mono',monospace;
-    font-size: 9.5px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 3px 9px;
-    border-radius: 3px;
-    border: 0.5px solid;
-  }
-  .fp-tag-zone1 { background: rgba(156,163,155,0.10); color: var(--cream-dim); border-color: rgba(156,163,155,0.3); }
-  .fp-tag-zone2 { background: rgba(91,159,224,0.10); color: var(--blue); border-color: rgba(91,159,224,0.3); }
-  .fp-tag-zone3 { background: rgba(74,222,128,0.10); color: var(--green); border-color: rgba(74,222,128,0.3); }
-  .fp-tag-zoneall { background: rgba(156,163,155,0.10); color: var(--cream-dim); border-color: rgba(156,163,155,0.3); }
-
-  .fp-preview-note {
-    font-family: 'Lora', Georgia, serif;
-    font-size: 14px;
-    color: var(--cream);
-    line-height: 1.8;
-  }
-
-  .fp-preview-state {
-    font-family:'IBM Plex Mono',monospace;
-    font-size: 11.5px;
-    color: var(--cream-dim);
-    padding: 20px 0;
-    letter-spacing: 0.04em;
-  }
-
-  .fp-hidden { display: none; }
-
-  @media (max-width:600px){
-    .fp-card{ padding:22px 20px; }
-  }
 </style>
 </head>
 <body>
@@ -487,8 +394,7 @@
     <div class="nav-links">
       <a href="#experiment">EXPERIMENT</a>
       <a href="#live-data">LIVE DATA</a>
-      <a href="#field-log">FIELD LOG</a>
-      <a href="#field">FIELD PHOTOS</a>
+      <a href="#field">FIELD</a>
       <a href="#writing">WRITING</a>
     </div>
   </nav>
@@ -500,42 +406,40 @@
 
   <div class="wrap">
   <header class="hero">
-    <h1>I quit tech<br>to farm.</h1>
-    <p class="sub">One farmer for one season testing everything on half an acre with all data shared publicly.</p>
+    <h1>I left tech<br>for one season.</h1>
+    <p class="sub">One farmer, one season, everything tested on half an acre with all data shared publicly.</p>
     <p class="lede">
-      Farm Protocols is an 8-month regenerative farming pilot testing whether
-      soil amendments produce measurably more nutritious food. All data, lab
-      results, and field observations are published in real time as the
-      season unfolds 🌱.
+      Farm Protocols was an 8-month regenerative farming pilot testing whether
+      soil amendments produce measurably more nutritious food. All the data,
+      lab results, and field observations from that season are published
+      here 🌱.
     </p>
     <p class="lede">
-      Today's produce is measurably less nutritious than it was 50 years ago,
-      this is one small attempt to see how we can close the gap.
+      Today's produce is measurably less nutritious than it was 50 years ago.
+      This was one small attempt to see how we could close the gap.
     </p>
 
-    <!-- TODO: update this line whenever something changes, same as the Notion homepage -->
-    <p class="now-line">Currently: tomatoes are in the ground, baseline soil tests are back, and the first Brix readings are coming up once fruit sets.</p>
+    <!-- TODO: update this line if the Substack link or status changes -->
+    <p class="now-line">The season closed in October. Nutrient density lab testing results coming soon. I'm still writing about what I learned on Substack <a href="https://bekaadair.substack.com" target="_blank" rel="noopener" style="color:var(--green);text-decoration:underline;">here</a>.</p>
 
     <div class="readout">
       <div class="readout-cell">
-        <div class="readout-label"><span class="dot"></span>SEASON DAY</div>
-        <div class="readout-value" id="seasonDay">—</div>
+        <div class="readout-label"><span class="dot"></span>SEASON</div>
+        <div class="readout-value" style="font-size:14px;">MAR&ndash;OCT 2026</div>
       </div>
       <div class="readout-cell">
-        <div class="readout-label"><span class="dot"></span>ZONES ACTIVE</div>
+        <div class="readout-label"><span class="dot"></span>ZONES TESTED</div>
         <div class="readout-value">1 · 2 · 3</div>
       </div>
       <div class="readout-cell">
-        <div class="readout-label"><span class="dot"></span>AIR TEMP HIGH</div>
-        <div class="readout-value" id="airTemp" style="font-size:14px;color:var(--cream-dim);">—</div>
+        <div class="readout-label"><span class="dot"></span>DAYS FARMED</div>
+        <div class="readout-value">217</div>
       </div>
       <div class="readout-cell">
-        <div class="readout-label"><span class="dot"></span>RAINFALL (IN)</div>
-        <div class="readout-value" id="rainfall" style="font-size:14px;color:var(--cream-dim);">—</div>
+        <div class="readout-label"><span class="dot"></span>STATUS</div>
+        <div class="readout-value" style="font-size:14px;">CLOSED</div>
       </div>
     </div>
-    <!-- TODO: this only renders once live-data.js successfully fetches your sheet -->
-    <p class="data-asof" id="dataAsOf"></p>
   </header>
 
   <section id="experiment">
@@ -578,30 +482,6 @@
     </p>
   </section>
 
-  <!-- ============================================================
-       FIELD LOG — standalone card, positioned above Live Data
-       ============================================================
-       Pulls the 3 most recent published entries from the same
-       Experiment Observations CSV used by field-log.html. Only
-       one place to update: the Google Sheet Publish column.
-       ============================================================ -->
-  <section id="field-log">
-    <div class="section-head">
-      <span class="section-title">Field Log</span>
-      <span class="section-note">What's happening out here</span>
-    </div>
-
-    <div class="fp-card">
-      <div id="fp-preview-feed"></div>
-      <div id="fp-preview-loading" class="fp-preview-state">loading recent entries&hellip;</div>
-      <div id="fp-preview-empty" class="fp-preview-state fp-hidden">no entries logged yet</div>
-    </div>
-
-    <a class="archive-link" href="/field-log.html">
-      <span class="dot"></span> View full field log
-    </a>
-  </section>
-
   <section id="live-data">
     <div class="section-head">
       <span class="section-title">Live Data</span>
@@ -612,13 +492,6 @@
       <div class="dash-label">Season Dashboard</div>
       <div class="dash-frame">
         <iframe src="https://datastudio.google.com/embed/reporting/3d536d00-9175-4807-8aa4-ada0cdf3bb3b/page/9nzsF" title="Farm Protocols season dashboard" frameborder="0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" loading="lazy"></iframe>
-      </div>
-    </div>
-
-    <div class="dash-block">
-      <div class="dash-label">Brix &amp; Harvest</div>
-      <div class="dash-frame">
-        <iframe src="https://datastudio.google.com/embed/reporting/9800d5e3-9031-40b2-a392-39d5bf5f23bc/page/9nzsF" title="Farm Protocols Brix and harvest dashboard" frameborder="0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" loading="lazy"></iframe>
       </div>
     </div>
 
@@ -721,250 +594,6 @@
   </footer>
 
 </div>
-
-<script>
-  // Season day counter. Adjust SEASON_START / SEASON_END if your dates shift.
-  (function () {
-    var el = document.getElementById('seasonDay');
-    if (!el) return;
-    var start = new Date('2026-03-28T00:00:00');
-    var end = new Date('2026-11-15T00:00:00');
-    var now = new Date();
-    var msPerDay = 1000 * 60 * 60 * 24;
-    var totalDays = Math.round((end - start) / msPerDay);
-    var dayNum = Math.round((now - start) / msPerDay);
-    if (dayNum < 0) { el.textContent = 'PRE-SEASON'; return; }
-    if (dayNum > totalDays) { el.textContent = totalDays + ' / ' + totalDays; return; }
-    el.textContent = dayNum + ' / ' + totalDays;
-  })();
-</script>
-
-<script>
-  // ============================================================
-  // LIVE DATA FROM YOUR GOOGLE SHEET
-  // ============================================================
-  // How this works: Google Sheets can publish any tab as a public,
-  // read-only CSV link (File > Share > Publish to web > pick the
-  // "Daily Log" tab > CSV). That link updates automatically whenever
-  // the sheet does. This script fetches it and reads the most recent
-  // row that actually has data, skipping any blank rows at the bottom.
-  //
-  // TODO before this does anything:
-  // 1. Publish your Daily Log tab to the web as CSV and paste that
-  //    URL in CSV_URL below.
-  // 2. Check FIELD_MAP against your sheet's real column headers.
-  //    I've listed a couple of likely variants for each field, first
-  //    match wins. Add your exact header text if it's not already here.
-  // ------------------------------------------------------------
-
-  var CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRCaGAl2h-6zRMujxqHH9OobJUCK6S-IAQo9wK_low2kUQeIq22V0rqEqyRZ8E3CJvC5c__Ev7e2-zd/pub?gid=322790927&single=true&output=csv';
-
-  var FIELD_MAP = {
-    date:     ['Date'],
-    airTemp:  ['Air Temp High (°F)', 'Air Temp High', 'Air Temp (°F)', 'Air Temp'],
-    rainfall: ['Rainfall (in)', 'Rainfall']
-  };
-
-  function parseCSV(text) {
-    // Minimal CSV parser that handles quoted fields containing commas,
-    // since your Weather Notes / Observations columns are free text.
-    var rows = [];
-    var row = [];
-    var field = '';
-    var inQuotes = false;
-    for (var i = 0; i < text.length; i++) {
-      var c = text[i];
-      if (inQuotes) {
-        if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
-        else if (c === '"') { inQuotes = false; }
-        else { field += c; }
-      } else {
-        if (c === '"') { inQuotes = true; }
-        else if (c === ',') { row.push(field); field = ''; }
-        else if (c === '\n' || c === '\r') {
-          if (field !== '' || row.length) { row.push(field); rows.push(row); }
-          field = ''; row = [];
-          if (c === '\r' && text[i + 1] === '\n') i++;
-        } else { field += c; }
-      }
-    }
-    if (field !== '' || row.length) { row.push(field); rows.push(row); }
-    return rows;
-  }
-
-  function findColumn(headers, candidates) {
-    for (var i = 0; i < candidates.length; i++) {
-      var idx = headers.indexOf(candidates[i]);
-      if (idx !== -1) return idx;
-    }
-    return -1;
-  }
-
-  function latestNonEmpty(rows, colIndex) {
-    if (colIndex === -1) return null;
-    for (var i = rows.length - 1; i >= 0; i--) {
-      var val = (rows[i][colIndex] || '').trim();
-      if (val !== '') return { value: val, row: rows[i] };
-    }
-    return null;
-  }
-
-  function loadLiveData() {
-    if (!CSV_URL || CSV_URL.indexOf('REPLACE_WITH') === 0) return; // not configured yet
-
-    fetch(CSV_URL)
-      .then(function (res) { return res.text(); })
-      .then(function (text) {
-        var rows = parseCSV(text);
-        if (!rows.length) return;
-        var headers = rows[0];
-        var dataRows = rows.slice(1);
-
-        var dateCol = findColumn(headers, FIELD_MAP.date);
-        var tempCol = findColumn(headers, FIELD_MAP.airTemp);
-        var rainCol = findColumn(headers, FIELD_MAP.rainfall);
-
-        var temp = latestNonEmpty(dataRows, tempCol);
-        var rain = latestNonEmpty(dataRows, rainCol);
-
-        var tempEl = document.getElementById('airTemp');
-        var rainEl = document.getElementById('rainfall');
-        var asOfEl = document.getElementById('dataAsOf');
-
-        if (temp && tempEl) tempEl.textContent = temp.value + '°F';
-        if (rain && rainEl) rainEl.textContent = rain.value + '"';
-
-        var mostRecent = temp || rain;
-        if (mostRecent && dateCol !== -1 && asOfEl) {
-          asOfEl.textContent = 'Live readings as of ' + mostRecent.row[dateCol];
-        }
-      })
-      .catch(function (err) {
-        console.warn('Farm Protocols: could not load live sheet data.', err);
-      });
-  }
-
-  loadLiveData();
-</script>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
-<script>
-  // ============================================================
-  // FIELD LOG PREVIEW — pulls from Experiment Observations tab
-  // ============================================================
-  (function() {
-    const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRCaGAl2h-6zRMujxqHH9OobJUCK6S-IAQo9wK_low2kUQeIq22V0rqEqyRZ8E3CJvC5c__Ev7e2-zd/pub?gid=834922159&single=true&output=csv";
-    const PREVIEW_COUNT = 3;
-
-    const zoneTagClass = {
-      "Zone 1": "fp-tag-zone1",
-      "Zone 2": "fp-tag-zone2",
-      "Zone 3": "fp-tag-zone3"
-    };
-    // Zone 1 grey, Zone 2 blue, Zone 3 green — matches the site's
-    // zone color coding used everywhere else (dashboards, cards).
-
-    function parseZones(zoneField) {
-      const zones = [];
-      ["Zone 1", "Zone 2", "Zone 3"].forEach(z => {
-        if (zoneField.includes(z) || zoneField.toLowerCase().includes("all zone")) {
-          zones.push(z);
-        }
-      });
-      if (zoneField.toLowerCase().includes("all zone") && zones.length === 0) {
-        return ["Zone 1", "Zone 2", "Zone 3"];
-      }
-      return zones;
-    }
-
-    function formatDate(dateStr) {
-      const d = new Date(dateStr);
-      if (isNaN(d)) return dateStr;
-      const month = d.toLocaleString('en-US', { month: 'short' });
-      return `${month} ${d.getDate()}, ${d.getFullYear()}`;
-    }
-
-    function renderZoneTags(zones) {
-      if (zones.length === 0 || zones.length === 3) {
-        return `<span class="fp-tag-zoneall">All zones</span>`;
-      }
-      return zones.map(z => `<span class="${zoneTagClass[z]}">${z}</span>`).join("");
-    }
-    // note: .fp-preview-tags span already sets the shared tag styling
-    // (font, padding, border-radius) so each fp-tag-zoneN class only
-    // needs to set color and background.
-
-    const zoneDotClass = {
-      "Zone 1": "fp-dot-zone1",
-      "Zone 2": "fp-dot-zone2",
-      "Zone 3": "fp-dot-zone3"
-    };
-    function renderDot(zones) {
-      if (zones.length !== 1) return "fp-dot-multi";
-      return zoneDotClass[zones[0]];
-    }
-
-    Papa.parse(CSV_URL, {
-      download: true,
-      header: true,
-      skipEmptyLines: true,
-      complete: function(results) {
-        // Fixed: was classList.add("hidden"), which doesn't exist in
-        // this stylesheet. Now correctly uses fp-hidden.
-        document.getElementById("fp-preview-loading").classList.add("fp-hidden");
-
-        // Trims whitespace from column headers before matching, since a
-        // trailing space on "Publish" broke this once before.
-        function getField(row, name) {
-          for (const key in row) {
-            if (key.trim() === name) return row[key];
-          }
-          return "";
-        }
-
-        const entries = results.data
-          .filter(row => (getField(row, "Publish") || "").trim().toUpperCase() === "Y")
-          .map(row => ({
-            date: getField(row, "Date") || "",
-            zones: parseZones(getField(row, "Zone")),
-            notes: getField(row, "Notes") || getField(row, "Measurement / Value") || ""
-          }))
-          .filter(e => e.date && e.notes)
-          .sort((a, b) => new Date(b.date) - new Date(a.date))
-          .slice(0, PREVIEW_COUNT);
-
-        const feed = document.getElementById("fp-preview-feed");
-
-        if (entries.length === 0) {
-          document.getElementById("fp-preview-empty").classList.remove("fp-hidden");
-          return;
-        }
-
-        feed.innerHTML = entries.map((e, i) => `
-          <div class="fp-preview-entry">
-            <div class="fp-connector">
-              <div class="fp-dot ${renderDot(e.zones)}"></div>
-              ${i < entries.length - 1 ? '<div class="fp-thread-line"></div>' : ''}
-            </div>
-            <div class="fp-preview-datecol">
-              <div class="fp-preview-date">${formatDate(e.date)}</div>
-            </div>
-            <div class="fp-preview-body">
-              <div class="fp-preview-tags">${renderZoneTags(e.zones)}</div>
-              <p class="fp-preview-note">${e.notes}</p>
-            </div>
-          </div>
-        `).join("");
-        // fp-preview-tags is styled once in CSS; each fp-tag-zoneN
-        // class layers on just the color and border for that zone.
-      },
-      error: function() {
-        document.getElementById("fp-preview-loading").textContent =
-          "could not load recent entries right now";
-      }
-    });
-  })();
-</script>
 
 </body>
 </html>
